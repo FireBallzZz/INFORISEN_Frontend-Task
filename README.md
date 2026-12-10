@@ -109,7 +109,7 @@ It also saves a full-page screenshot for review. I tested the interactive parts 
 
 ## Deployment
 
-This is a static site deployed on [Vercel](https://vercel.com) with no build step. The CSS and JS links include a version query (`?v=4`) so browsers fetch fresh files after each update.
+This is a static site deployed on [Vercel](https://vercel.com) with no build step. The CSS and JS links include a version query (`?v=5`) so browsers fetch fresh files after each update.
 
 ---
 

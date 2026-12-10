@@ -700,6 +700,7 @@ address { font-style: normal; }
   .country-card::before { display: none; }
 
   .footer__top { flex-direction: column; align-items: flex-start; }
+  .footer__social a { width: 40px; height: 40px; }
 }
 
 @media (max-width: 640px) {
@@ -732,5 +733,4 @@ address { font-style: normal; }
   .footer__cols { grid-template-columns: 1fr 1fr; }
   .footer__cols > div:first-child { grid-column: 1 / -1; }
   .footer__bottom { flex-direction: column; }
-  .footer__social a { width: 40px; height: 40px; }
 }
