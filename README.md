@@ -2,7 +2,7 @@
 
 A responsive landing page for **Inforisen**, an SMM (social media marketing) panel, built from the Figma design provided for the Inforisen frontend intern task.
 
-**Live demo:** _coming soon_
+**Live demo:** https://inforisen-frontend-task-bay.vercel.app
 
 ![Tech](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![Tech](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
